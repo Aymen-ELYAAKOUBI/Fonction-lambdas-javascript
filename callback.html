@@ -1,0 +1,15 @@
+<html>
+<head><title>callback</title></head>
+<body>
+</body>
+<script>
+console.log("Debut");
+function verifierNombre(n, callback) {
+if (n % 2 === 0) {
+	callback("le nombre est pair.")
+	} else{
+		callback("le nombre est impair."); }}
+function afficherMessage(x) {console.log(x);}
+verifierNombre(7, afficherMessage);
+</script>
+</html>
